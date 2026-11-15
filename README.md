@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This is an end-to-end analytics project that simulates a transaction-based business environment, similar to the kind of order and trading data seen in financial services. The objective was to build the complete analytics pipeline—from raw data ingestion to dashboards, insights, and business recommendations—while demonstrating the skills expected from a Product/Data Analyst role.
+This is an end-to-end analytics project that simulates a transaction-based business environment, similar to the kind of order and trading data seen in financial services. The objective was to build the complete analytics pipeline, from raw data ingestion to dashboards, insights, and business recommendations—while demonstrating the skills expected from a Product/Data Analyst role.
 
 ## Project Workflow
 
